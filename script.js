@@ -1,5 +1,5 @@
 // COUNTDOWN
-const eventDate = new Date("Dec 12, 2026 08:00:00").getTime();
+const eventDate = new Date("Dec 15, 2026 08:00:00").getTime();
 setInterval(() => {
   const el = document.getElementById("countdown");
   if(!el) return;
