@@ -1,16 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Register | TechFest 2026</title><link rel="stylesheet" href="style.css"></head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | TechFest 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-<header><h1>📝 Register Now</h1><nav><a href="index.html">Home</a> <a href="about.html">About</a> <a href="schedule.html">Schedule</a> <a href="speakers.html">Speakers</a> <a href="register.html">Register</a></nav></header>
-<div class="container"><form id="regForm">
-<input type="text" id="name" placeholder="Full Name">
-<input type="email" id="email" placeholder="Email Address">
-<input type="tel" id="phone" placeholder="Phone e.g. 0712345678">
-<select id="day"><option value="">Select Day to Attend</option><option value="Day 1">Day 1 - Friday</option><option value="Day 2">Day 2 - Saturday</option><option value="Day 3">Day 3 - Sunday</option><option value="All Days">All Days</option></select>
-<button type="submit">Register for TechFest</button><div id="msg"></div>
-</form></div>
-<footer>© 2026 TechFest - Group 29</footer>
-<script src="script.js"></script>
+  <header>
+    <h1>📝 Register Now</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="speakers.html">Speakers</a>
+      <a href="register.html" class="active">Register</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <form id="regForm">
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="email" id="email" placeholder="Email Address">
+      <input type="tel" id="phone" placeholder="Phone e.g. 0712345678">
+      <input type="text" id="school" placeholder="School Name e.g. Nyeri High School">
+      <select id="county">
+        <option value="">-- Select School County --</option>
+        <option value="Baringo">Baringo</option>
+        <option value="Bomet">Bomet</option>
+        <option value="Bungoma">Bungoma</option>
+        <option value="Busia">Busia</option>
+        <option value="Elgeyo-Marakwet">Elgeyo-Marakwet</option>
+        <option value="Embu">Embu</option>
+        <option value="Garissa">Garissa</option>
+        <option value="Homa Bay">Homa Bay</option>
+        <option value="Isiolo">Isiolo</option>
+        <option value="Kajiado">Kajiado</option>
+        <option value="Kakamega">Kakamega</option>
+        <option value="Kericho">Kericho</option>
+        <option value="Kiambu">Kiambu</option>
+        <option value="Kilifi">Kilifi</option>
+        <option value="Kirinyaga">Kirinyaga</option>
+        <option value="Kisii">Kisii</option>
+        <option value="Kisumu">Kisumu</option>
+        <option value="Kitui">Kitui</option>
+        <option value="Kwale">Kwale</option>
+        <option value="Laikipia">Laikipia</option>
+        <option value="Lamu">Lamu</option>
+        <option value="Machakos">Machakos</option>
+        <option value="Makueni">Makueni</option>
+        <option value="Mandera">Mandera</option>
+        <option value="Marsabit">Marsabit</option>
+        <option value="Meru">Meru</option>
+        <option value="Migori">Migori</option>
+        <option value="Mombasa">Mombasa</option>
+        <option value="Murang'a">Murang'a</option>
+        <option value="Nairobi">Nairobi</option>
+        <option value="Nakuru">Nakuru</option>
+        <option value="Nandi">Nandi</option>
+        <option value="Narok">Narok</option>
+        <option value="Nyamira">Nyamira</option>
+        <option value="Nyandarua">Nyandarua</option>
+        <option value="Nyeri">Nyeri</option>
+        <option value="Samburu">Samburu</option>
+        <option value="Siaya">Siaya</option>
+        <option value="Taita-Taveta">Taita-Taveta</option>
+        <option value="Tana River">Tana River</option>
+        <option value="Tharaka-Nithi">Tharaka-Nithi</option>
+        <option value="Trans Nzoia">Trans Nzoia</option>
+        <option value="Turkana">Turkana</option>
+        <option value="Uasin Gishu">Uasin Gishu</option>
+        <option value="Vihiga">Vihiga</option>
+        <option value="Wajir">Wajir</option>
+        <option value="West Pokot">West Pokot</option>
+      </select>
+      <select id="day">
+        <option value="">Select Day to Attend</option>
+        <option value="Day 1">Day 1 - Fri (Opening + Robotics + Hackathon)</option>
+        <option value="Day 2">Day 2 - Sat (Web Workshop + AI Talk + Talent Show)</option>
+        <option value="Day 3">Day 3 - Sun (Science Exhibition + Awards)</option>
+        <option value="All Days">All 3 Days</option>
+      </select>
+      <button type="submit">Register for TechFest</button>
+      <div id="msg"></div>
+    </form>
+  </div>
+
+  <footer>© 2026 TechFest - Group 29</footer>
+  <script src="script.js"></script>
 </body>
 </html>
